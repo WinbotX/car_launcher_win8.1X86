@@ -1,0 +1,29 @@
+<UserControl x:Class="WinBotX.Views.MusicView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             mc:Ignorable="d"
+             d:DesignHeight="768" d:DesignWidth="1024"
+             Background="Black">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/> <!-- Title -->
+            <RowDefinition Height="*"/>    <!-- Song List -->
+            <RowDefinition Height="Auto"/> <!-- Controls -->
+            <RowDefinition Height="Auto"/> <!-- Back Button -->
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Music Player" Grid.Row="0" Foreground="White" FontSize="48" HorizontalAlignment="Center" Margin="20"/>
+
+        <ListBox x:Name="SongListBox" Grid.Row="1" Margin="20" Background="#222" Foreground="White" BorderThickness="1" BorderBrush="DarkGray" FontSize="24"/>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Center" Margin="10">
+            <Button x:Name="PlayButton" Content="Play" Width="120" Height="60" Margin="10" FontSize="24" Click="PlayButton_Click"/>
+            <Button x:Name="PauseButton" Content="Pause" Width="120" Height="60" Margin="10" FontSize="24" Click="PauseButton_Click"/>
+            <Button x:Name="StopButton" Content="Stop" Width="120" Height="60" Margin="10" FontSize="24" Click="StopButton_Click"/>
+        </StackPanel>
+
+        <Button x:Name="BackButton" Grid.Row="3" Content="Back" FontSize="30" VerticalAlignment="Center" HorizontalAlignment="Left" Margin="20,10,20,20" Click="BackButton_Click"/>
+    </Grid>
+</UserControl>

@@ -1,0 +1,34 @@
+<UserControl x:Class="WinBotX.Views.CarpetView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             mc:Ignorable="d"
+             d:DesignHeight="768" d:DesignWidth="1024"
+             Background="Black" Loaded="CarpetView_Loaded" Unloaded="CarpetView_Unloaded">
+    <Grid>
+        <Canvas x:Name="EyeCanvas">
+            <Ellipse x:Name="LeftEye" Width="150" Height="150" Stroke="White" StrokeThickness="3">
+                <Ellipse.Fill>
+                    <RadialGradientBrush>
+                        <GradientStop Color="Cyan" Offset="0.0" />
+                        <GradientStop Color="Blue" Offset="1.0" />
+                    </RadialGradientBrush>
+                </Ellipse.Fill>
+            </Ellipse>
+            <Ellipse x:Name="RightEye" Width="150" Height="150" Stroke="White" StrokeThickness="3">
+                <Ellipse.Fill>
+                    <RadialGradientBrush>
+                        <GradientStop Color="Cyan" Offset="0.0" />
+                        <GradientStop Color="Blue" Offset="1.0" />
+                    </RadialGradientBrush>
+                </Ellipse.Fill>
+            </Ellipse>
+        </Canvas>
+
+        <StackPanel VerticalAlignment="Bottom" HorizontalAlignment="Center" Orientation="Horizontal" Margin="20">
+            <Button x:Name="BackButton" Content="Back to Home" Width="220" Height="60" Margin="10" FontSize="20" Click="BackButton_Click"/>
+            <Button x:Name="TalkButton" Content="Talk to Carpet" Width="220" Height="60" Margin="10" FontSize="20" Click="TalkButton_Click"/>
+        </StackPanel>
+    </Grid>
+</UserControl>
